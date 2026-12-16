@@ -8,7 +8,7 @@ Sitio estático (HTML + CSS), listo para GitHub Pages.
 | `index.html` | La página (contenido, metadatos SEO y datos estructurados de Google) |
 | `styles.css` | Diseño con la paleta institucional (navy, dorado, crema) |
 | `img/` | Logo, ícono de pestaña y fotos de los abogados (falta `ralph-evans.jpg`) |
-| `img/servicios/` | Fotos de cada área de práctica (Unsplash, licencia gratuita de uso comercial) |
+| `img/servicios/` | Fotos de cada área de práctica (generadas con Canva IA en azul marino y dorado) |
 | `derecho-penal/`, `derecho-civil/`, … | Páginas individuales de cada servicio (para posicionar en Google) |
 | `herramientas/generar_servicios.py` | Genera las páginas de servicio. Edite los textos ahí y ejecute `python3 herramientas/generar_servicios.py` |
 | `main.js` | Menú móvil y año del pie de página |
@@ -32,10 +32,12 @@ Oficina: Calle 51 Este y Calle Manuel María Icaza, Edificio Magna Corp., Piso 5
 3. Conectar el dominio `ejec.legal`: en Settings → Pages → Custom domain escribir `ejec.legal`, y en el proveedor del dominio crear los registros DNS que GitHub indique (4 registros A apuntando a GitHub Pages).
 
 ## Al cambiar el diseño
-Si modifica `styles.css` o `main.js`, suba el número `?v=4` a `?v=5` en `index.html`, `404.html` y `herramientas/generar_servicios.py` (y vuelva a generar las páginas), para que los navegadores carguen la versión nueva.
+Si modifica `styles.css` o `main.js`, suba el número `?v=6` a `?v=7` en `index.html`, `404.html` y `herramientas/generar_servicios.py` (y vuelva a generar las páginas), para que los navegadores carguen la versión nueva.
 
 ## Diseño (v4)
 
 - Tipografías (Google Fonts): **Cormorant Garamond** para títulos y **Manrope** para textos.
-- Fotos de portada en `img/portada/` (Unsplash): horizonte de Panamá, oficina y biblioteca.
-- **Foto del Mgter. Ralph R. Evans:** guárdela como `img/ralph-evans.jpg` (640×800) y, en `index.html`, reemplace el bloque `x-lawyer-photo-empty` por la etiqueta `<img>` indicada en el comentario HTML de esa sección.
+- Portada: `img/portada/despacho-*.jpg` (Canva IA). Oficina y biblioteca: Unsplash.
+- Retrato del Lic. Cajiao con fondo azul de marca (fondo quitado en Canva).
+- Imagen para compartir `og-image.png` diseñada en Canva con el logo del Estudio.
+- **Fotos de los socios:** `img/ralph-evans.jpg` y `img/gabriel-cajiao.jpg` (640×800), con fondo azul de marca hecho en Canva. Para cambiar una, reemplace el archivo con otro del mismo tamaño y nombre.

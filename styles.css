@@ -296,14 +296,14 @@ strong { font-weight: 700; }
 .wa-float {
   position: fixed; right: 1.4rem; bottom: 1.4rem; z-index: 50;
   display: flex; align-items: center; gap: .7rem;
-  background: var(--navy); color: var(--white);
-  border: 1.5px solid var(--gold); border-radius: 999px;
+  background: #1a9e50; color: var(--white);
+  border: 0; border-radius: 999px;
   padding: .7rem 1.2rem .7rem .75rem; text-decoration: none;
-  box-shadow: 0 8px 28px rgba(27,31,59,.35);
-  transition: transform .2s ease, box-shadow .2s ease;
+  box-shadow: 0 8px 28px rgba(18,140,70,.35);
+  transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
 }
-.wa-float:hover { transform: translateY(-3px); box-shadow: 0 12px 34px rgba(27,31,59,.45); }
-.wa-float svg { width: 34px; height: 34px; fill: var(--gold); }
+.wa-float:hover { background: #138a43; transform: translateY(-3px); box-shadow: 0 12px 34px rgba(18,140,70,.45); }
+.wa-float svg { width: 34px; height: 34px; fill: var(--white); }
 .wa-float-label { font-family: var(--font-sans); font-size: .86rem; font-weight: bold; letter-spacing: .03em; }
 
 /* ---------- Animación sutil ---------- */
@@ -325,26 +325,6 @@ strong { font-weight: 700; }
   .steps { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 780px) {
-  .nav-burger {
-    display: grid; place-items: center; width: 44px; height: 44px; cursor: pointer;
-  }
-  .nav-burger span, .nav-burger span::before, .nav-burger span::after {
-    content: ""; display: block; width: 24px; height: 2px; background: var(--gold); position: relative;
-    transition: transform .2s ease;
-  }
-  .nav-burger span::before { position: absolute; top: -7px; }
-  .nav-burger span::after { position: absolute; top: 7px; }
-  .nav-links {
-    position: absolute; top: 100%; left: 0; right: 0;
-    flex-direction: column; align-items: flex-start; gap: 0;
-    background: var(--navy); border-top: 1px solid rgba(197,165,90,.3); border-bottom: 2px solid var(--gold);
-    padding: .5rem 1.5rem 1.2rem;
-    display: none;
-  }
-  .nav-links li { width: 100%; }
-  .nav-links a { display: block; padding: .8rem 0; font-size: 1rem; }
-  .nav-links .nav-cta { display: inline-block; margin-top: .6rem; padding: .6rem 1.2rem; }
-  .nav.open .nav-links { display: flex; }
   .hero { padding: 3.5rem 1.5rem 4.5rem; }
   .section { padding: 4.5rem 0; }
   .wa-float-label { display: none; }
@@ -479,7 +459,7 @@ strong { font-weight: 700; }
 .hero-trust + .hero-pillars { margin-top: 1.8rem; }
 .lawyer-bio { display: block; margin-top: .8rem; font-family: var(--font-sans); font-size: .84rem; line-height: 1.55; color: var(--text-light); }
 .nav-links .nav-lang { border-left: 1px solid rgba(197,165,90,.4); padding-left: 1.2rem; }
-@media (max-width: 780px) { .nav-links .nav-lang { border-left: 0; padding-left: 0; } }
+
 
 
 /* =========================================================
@@ -695,3 +675,30 @@ strong { font-weight: 700; }
   .x-lawyer-photo.x-lawyer-photo-empty { aspect-ratio: 16 / 9; }
   .x-lawyer-photo-empty img { width: auto; height: 75%; }
 }
+
+/* Menú hamburguesa en pantallas medianas y móviles */
+@media (max-width: 1000px) {
+  .nav-burger {
+    display: grid; place-items: center; width: 44px; height: 44px; cursor: pointer;
+  }
+  .nav-burger span, .nav-burger span::before, .nav-burger span::after {
+    content: ""; display: block; width: 24px; height: 2px; background: var(--gold); position: relative;
+    transition: transform .2s ease;
+  }
+  .nav-burger span::before { position: absolute; top: -7px; }
+  .nav-burger span::after { position: absolute; top: 7px; }
+  .nav-links {
+    position: absolute; top: 100%; left: 0; right: 0;
+    flex-direction: column; align-items: flex-start; gap: 0;
+    background: var(--navy); border-top: 1px solid rgba(197,165,90,.3); border-bottom: 2px solid var(--gold);
+    padding: .5rem 1.5rem 1.2rem;
+    display: none;
+  }
+  .nav-links li { width: 100%; }
+  .nav-links a { display: block; padding: .8rem 0; font-size: 1rem; }
+  .nav-links .nav-cta { display: inline-block; margin-top: .6rem; padding: .6rem 1.2rem; }
+  .nav.open .nav-links { display: flex; }
+  .nav-links .nav-lang { border-left: 0; padding-left: 0; }
+  .x-header .nav-links { background: var(--navy); }
+}
+.nav-links a { white-space: nowrap; }

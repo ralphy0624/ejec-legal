@@ -27,7 +27,7 @@ SERVICIOS = [
         "h1": "Abogado penalista <em>en Panamá</em>",
         "eyebrow": "Derecho Penal · Sistema Penal Acusatorio",
         "img": "derecho-penal",
-        "alt": "Mazo de juez sobre un escritorio oscuro, símbolo de la defensa penal en Panamá",
+        "alt": "Balanza de la justicia y mazo de juez sobre un escritorio de madera oscura, símbolo de la defensa penal",
         "intro": "Una citación de la Fiscalía, una denuncia en su contra o haber sido víctima de un delito son situaciones que exigen actuar con rapidez y con una estrategia clara. Como abogados penalistas en Panamá, le acompañamos en todas las etapas del Sistema Penal Acusatorio, regulado por el Código Procesal Penal (Ley 63 de 2008): desde la primera entrevista en Fiscalía hasta el juicio oral. Representamos tanto a víctimas y querellantes que buscan que se investigue y repare el daño, como a personas investigadas que necesitan una defensa técnica seria, oportuna y respetuosa de sus garantías.",
         "servicios": [
             ("Querellas y denuncias", "Redactamos y presentamos su querella ante el Ministerio Público y le constituimos como querellante."),
@@ -49,7 +49,7 @@ SERVICIOS = [
             ("¿Qué diferencia hay entre presentar una denuncia y una querella?",
              "La denuncia pone en conocimiento del Ministerio Público un hecho que podría ser delito; cualquier persona puede presentarla. La querella, en cambio, la presenta la víctima, normalmente por medio de abogado, y le permite participar activamente en el proceso: aportar elementos, solicitar diligencias, intervenir en audiencias y, en su momento, sostener una acusación. Según el caso, le orientamos sobre cuál vía conviene más a sus intereses."),
         ],
-        "boton": "Consultar mi caso penal",
+        "boton": "Quiero consultar un caso",
         "mensaje": "Hola, Estudio Evans-Cajiao. Necesito orientación sobre un asunto penal (citación, querella o audiencia). ¿Podemos agendar una consulta?",
     },
     {
@@ -61,7 +61,7 @@ SERVICIOS = [
         "h1": "Abogado civil <em>en Panamá</em>",
         "eyebrow": "Derecho Civil · Patrimonio, cobros y sucesiones",
         "img": "derecho-civil",
-        "alt": "Llaves y una pequeña casa sobre una mesa, símbolo de asuntos inmobiliarios y sucesiones",
+        "alt": "Llaves de una casa sobre un contrato firmado, símbolo de asuntos inmobiliarios y sucesiones",
         "intro": "Una deuda que no le pagan, un daño que nadie quiere asumir, una herencia sin repartir o un conflicto con su inquilino pueden afectar seriamente su patrimonio y su tranquilidad. Como abogados civilistas en Panamá, analizamos su caso, le explicamos sus opciones con claridad y defendemos sus intereses ante los juzgados civiles o mediante acuerdos bien documentados. Trabajamos procesos ordinarios, ejecutivos y cautelares, sucesiones, asuntos inmobiliarios y arrendamientos, siempre buscando la vía más eficiente para usted.",
         "servicios": [
             ("Procesos ordinarios", "Demandamos o contestamos reclamaciones civiles de mayor complejidad ante los tribunales."),
@@ -95,7 +95,7 @@ SERVICIOS = [
         "h1": "Abogado comercial <em>en Panamá</em>",
         "eyebrow": "Derecho Comercial · Empresas y emprendedores",
         "img": "derecho-comercial",
-        "alt": "Apretón de manos sobre un contrato en una reunión de negocios",
+        "alt": "Plumas estilográficas sobre documentos corporativos y un sello de lacre",
         "intro": "Un negocio crece mejor cuando sus bases jurídicas están en orden. Como abogados comerciales en Panamá, acompañamos a emprendedores, empresas familiares y compañías establecidas en la constitución de sociedades anónimas, la redacción de contratos, la preparación de actas y poderes, y la organización de su gobierno corporativo. Cuando surgen diferencias con socios, clientes o proveedores, le asesoramos para negociar con respaldo o, si hace falta, para llevar la disputa ante los tribunales. Nuestro objetivo es que usted tome decisiones empresariales con seguridad jurídica.",
         "servicios": [
             ("Constitución de sociedades anónimas", "Estructuramos y constituimos su sociedad, con un pacto social adaptado a su negocio."),
@@ -128,7 +128,7 @@ SERVICIOS = [
         "h1": "Abogado de familia <em>en Panamá</em>",
         "eyebrow": "Derecho de Familia · Divorcio, pensión y menores",
         "img": "derecho-familia",
-        "alt": "Adulto tomando de la mano a un niño, símbolo de guarda, crianza y pensión alimenticia",
+        "alt": "Mano de un niño tomando la mano de un adulto, símbolo de guarda, crianza y pensión alimenticia",
         "intro": "Los asuntos de familia tocan lo más importante de su vida, y por eso requieren un abogado que combine firmeza jurídica con sensibilidad humana. Como abogados de familia en Panamá, le acompañamos en divorcios, pensiones alimenticias, guarda y crianza, régimen de visitas, filiación y unión de hecho, conforme al Código de la Familia. Siempre que sea posible, buscamos acuerdos que reduzcan el desgaste emocional; cuando no lo es, defendemos sus derechos ante los juzgados de familia, con discreción y poniendo por delante el bienestar de los menores.",
         "servicios": [
             ("Divorcio por mutuo consentimiento", "Preparamos el acuerdo y tramitamos el proceso cuando ambos cónyuges están de acuerdo."),
@@ -162,7 +162,7 @@ SERVICIOS = [
         "h1": "Abogado de migración <em>y trámites ante el Estado</em>",
         "eyebrow": "Derecho Administrativo y Migratorio",
         "img": "migracion",
-        "alt": "Pasaporte con sellos de entrada junto a documentos, símbolo de trámites de residencia en Panamá",
+        "alt": "Documentos de viaje, pluma y globo terráqueo sobre un escritorio, símbolo de trámites de residencia",
         "intro": "Los trámites ante el Estado pueden volverse largos y confusos: requisitos que cambian, expedientes detenidos o resoluciones que le perjudican. Como abogados de migración y derecho administrativo en Panamá, gestionamos sus solicitudes, licencias y permisos ante ministerios e instituciones públicas, y presentamos los recursos correspondientes cuando una decisión no se ajusta a derecho. Además, acompañamos a extranjeros y a sus empleadores en su proceso ante el Servicio Nacional de Migración y el Ministerio de Trabajo, desde la residencia temporal o permanente hasta la naturalización.",
         "servicios": [
             ("Trámites ante instituciones públicas", "Gestionamos solicitudes, licencias, permisos y certificaciones ante ministerios, municipios y entidades del Estado."),
@@ -196,7 +196,7 @@ SERVICIOS = [
         "h1": "Abogado marítimo <em>en Panamá</em>",
         "eyebrow": "Derecho Marítimo · Naves, fletamento y reclamaciones",
         "img": "derecho-maritimo",
-        "alt": "Buque cruzando las esclusas del Canal de Panamá",
+        "alt": "Buque portacontenedores cruzando unas esclusas al atardecer",
         "intro": "Panamá es un referente mundial en registro de naves y actividad marítima, y este sector requiere asesoría precisa. Como abogados marítimos en Panamá, asistimos a propietarios, operadores, armadores y gente de mar en el registro y la documentación de embarcaciones, la negociación de contratos de transporte y fletamento, y la atención de reclamaciones y procesos ante la jurisdicción marítima. Le ayudamos a cumplir sus obligaciones y a proteger sus intereses frente a terceros.",
         "servicios": [
             ("Registro y documentación de naves", "Gestionamos inscripción, renovaciones y documentación ante la Autoridad Marítima de Panamá."),
@@ -287,13 +287,13 @@ def footer(prefix):
     <a class="mb-tel" href="tel:{TEL}">{TEL_ICON} Llamar</a>
   </nav>
 
-  <script src="{prefix}main.js?v=4" defer></script>'''
+  <script src="{prefix}main.js?v=6" defer></script>'''
 
 
 def pagina(s):
     url = f"{SITIO}/{s['slug']}/"
-    img_l = f"../img/servicios/{s['img']}-1400.webp"
-    img_s = f"../img/servicios/{s['img']}-720.webp"
+    img_l = f"../img/servicios/{s['img']}-1400.jpg"
+    img_s = f"../img/servicios/{s['img']}-720.jpg"
     ld = {
         "@context": "https://schema.org",
         "@graph": [
@@ -304,7 +304,7 @@ def pagina(s):
                 "serviceType": s["nombre"],
                 "description": s["description"],
                 "url": url,
-                "image": f"{SITIO}/img/servicios/{s['img']}-1400.webp",
+                "image": f"{SITIO}/img/servicios/{s['img']}-1400.jpg",
                 "areaServed": {"@type": "Country", "name": "Panamá"},
                 "provider": {"@id": f"{SITIO}/#firma"},
                 "hasOfferCatalog": {
@@ -374,7 +374,7 @@ def pagina(s):
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="../styles.css?v=4">
+  <link rel="stylesheet" href="../styles.css?v=6">
   <script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=2)}
   </script>
@@ -498,7 +498,7 @@ def pagina_en():
                 "description": EN["description"],
                 "url": url,
                 "inLanguage": "en",
-                "image": f"{SITIO}/img/servicios/migracion-1400.webp",
+                "image": f"{SITIO}/img/servicios/migracion-1400.jpg",
                 "areaServed": {"@type": "Country", "name": "Panama"},
                 "provider": {"@id": f"{SITIO}/#firma"},
                 "availableChannel": {"@type": "ServiceChannel", "serviceUrl": url, "availableLanguage": ["English", "Spanish"]},
@@ -553,7 +553,7 @@ def pagina_en():
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="../../styles.css?v=4">
+  <link rel="stylesheet" href="../../styles.css?v=6">
   <script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=2)}
   </script>
@@ -598,7 +598,7 @@ def pagina_en():
         </ul>
       </div>
       <div class="svc-media">
-        <img src="../../img/servicios/migracion-1400.webp" srcset="../../img/servicios/migracion-720.webp 720w, ../../img/servicios/migracion-1400.webp 1200w" sizes="(max-width: 960px) 100vw, 480px" alt="Passport with entry stamps next to documents, representing residency procedures in Panama" width="1200" height="675" fetchpriority="high">
+        <img src="../../img/servicios/migracion-1400.jpg" srcset="../../img/servicios/migracion-720.jpg 720w, ../../img/servicios/migracion-1400.jpg 1200w" sizes="(max-width: 960px) 100vw, 480px" alt="Travel documents, a pen and a globe on a desk, representing residency procedures" width="1200" height="675" fetchpriority="high">
       </div>
     </div>
   </header>
@@ -662,7 +662,7 @@ def pagina_en():
     <a class="mb-wa" href="{link}" target="_blank" rel="noopener">{WA_ICON.replace('class="wa-icon" ', '')} WhatsApp</a>
     <a class="mb-tel" href="tel:{TEL}">{TEL_ICON} Call</a>
   </nav>
-  <script src="../../main.js?v=4" defer></script>
+  <script src="../../main.js?v=6" defer></script>
 </body>
 </html>
 '''
